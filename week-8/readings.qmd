@@ -1,0 +1,17 @@
+---
+title: "AI in Health and Medicine - readings"
+format: html
+---
+
+[Required Readings]{.underline}
+
+Pranav Rajpurkar, Emma Chen, Oishi Banerjee, and Eric J Topol. *AI in health and medicine.* Nature Medicine, 2022. 28, 31-38. 
+
+[AI in Health and Medicine (PDF)](/documents/week-8/AI_in_Health_and_Medicine_ReviewPaper.pdf)
+
+Syed Ahmar Shah, Carmelo Velardo, Andrew Farmer, and Lionel Tarassenko. *Exacerbations in Chronic Obstructive Pulmonary Disease: Identification and Prediction Using a Digital Health System.* Journal of Medical Internet Research, 2017. 19:e69.
+
+[Exacerbations in COPD](/documents/week-8/Exacerbations_in_COPD_CaseStudy.pdf)
+
+[Slides]{.underline}
+[AI in Health and Medicine (slides)](/documents/week-8/AI-in-medicine-GuestLecture-Nov2026.pdf)
