@@ -35,15 +35,327 @@
     "text": "Find current contact details for the course organiser, course secretary and teaching team in the course area on Learn.\n\n\n\n Back to top"
   },
   {
-    "objectID": "week-8/readings.html",
-    "href": "week-8/readings.html",
-    "title": "AI in Health and Medicine - readings",
+    "objectID": "week-10/topic-4.html",
+    "href": "week-10/topic-4.html",
+    "title": "GWAS Resources",
     "section": "",
-    "text": "Required Readings\nPranav Rajpurkar, Emma Chen, Oishi Banerjee, and Eric J Topol. AI in health and medicine. Nature Medicine, 2022. 28, 31-38. \nAI in Health and Medicine (PDF)\nSyed Ahmar Shah, Carmelo Velardo, Andrew Farmer, and Lionel Tarassenko. Exacerbations in Chronic Obstructive Pulmonary Disease: Identification and Prediction Using a Digital Health System. Journal of Medical Internet Research, 2017. 19:e69.\nExacerbations in COPD\nSlides AI in Health and Medicine (slides)\n\n\n\n Back to top",
+    "text": "A number of software packages have been developed for conducting genome-wide association studies. A few of the more common packages are:\n\nPLINK: General-purpose command line program available on Linux, Windows, and MacOS. Contains routines for opening, filtering, and converting genomic data in a number of formats. Runs linear and logistic association tests for unrelated participants. Also has a version 2 under development. This is the program that is taught in most GWAS courses.\nGCTA: Software package primarily for estimating heritabilty using genomic data, it can also perform GWAS while correcting for relatedness among participants. Contians a number of other features for downstream analysis, such as conditional analysis and gene-based tests. Uses a linear approximation for case-control GWAS.\nLDAK: Similar to GCTA but can fit models for different genetic architectures.\nBOLT-LMM: Similar to GCTA but uses a fast approximation that speeds up computation considerably. Appropriate when analysing very large samples. Uses a linear approximation for case-control GWAS.\nregenie: Fast software when GWASing multiple traits, possibly with related participants. Applicable to case-control GWAS.\n\nThere are several R packages that are useful for GWAS:\n\nbigsnpr: Managing and performing quality control on SNP data\nBioconductor: repository of bioinformatics packages\nieugwasr: query the OpenGWAS database\n\nWeb applications:\n\nFUMA: functional annotation and mapping of GWAS summary statistics\nLocusZoom: interactive region plots from GWAS summary statistics\n\nAdditional tools for different stages of a GWAS analysis are listed in Table 1 of the Uffelmann primer.\nThere is also a big list of software used for genetic analysis maintained on GitHub as the Rockefeller List: https://gaow.github.io/genetic-analysis-software/0/",
+    "crumbs": [
+      "Home",
+      "Week 10: Working with Genomic Data",
+      "Topic 4:GWAS Resources"
+    ]
+  },
+  {
+    "objectID": "week-10/topic-4.html#software",
+    "href": "week-10/topic-4.html#software",
+    "title": "GWAS Resources",
+    "section": "",
+    "text": "A number of software packages have been developed for conducting genome-wide association studies. A few of the more common packages are:\n\nPLINK: General-purpose command line program available on Linux, Windows, and MacOS. Contains routines for opening, filtering, and converting genomic data in a number of formats. Runs linear and logistic association tests for unrelated participants. Also has a version 2 under development. This is the program that is taught in most GWAS courses.\nGCTA: Software package primarily for estimating heritabilty using genomic data, it can also perform GWAS while correcting for relatedness among participants. Contians a number of other features for downstream analysis, such as conditional analysis and gene-based tests. Uses a linear approximation for case-control GWAS.\nLDAK: Similar to GCTA but can fit models for different genetic architectures.\nBOLT-LMM: Similar to GCTA but uses a fast approximation that speeds up computation considerably. Appropriate when analysing very large samples. Uses a linear approximation for case-control GWAS.\nregenie: Fast software when GWASing multiple traits, possibly with related participants. Applicable to case-control GWAS.\n\nThere are several R packages that are useful for GWAS:\n\nbigsnpr: Managing and performing quality control on SNP data\nBioconductor: repository of bioinformatics packages\nieugwasr: query the OpenGWAS database\n\nWeb applications:\n\nFUMA: functional annotation and mapping of GWAS summary statistics\nLocusZoom: interactive region plots from GWAS summary statistics\n\nAdditional tools for different stages of a GWAS analysis are listed in Table 1 of the Uffelmann primer.\nThere is also a big list of software used for genetic analysis maintained on GitHub as the Rockefeller List: https://gaow.github.io/genetic-analysis-software/0/",
+    "crumbs": [
+      "Home",
+      "Week 10: Working with Genomic Data",
+      "Topic 4:GWAS Resources"
+    ]
+  },
+  {
+    "objectID": "week-10/topic-4.html#summary-statistics",
+    "href": "week-10/topic-4.html#summary-statistics",
+    "title": "GWAS Resources",
+    "section": "Summary statistics",
+    "text": "Summary statistics\n\nSources\nSummary statistics are the output of SNP association effect sizes and p-values from a GWAS. Summary statistics are available in full or in part from a number of websites:\n\nGWAS Catalog: Comprehensive catalog of phenotype-SNP associations. Usually only contains independent significant SNPs from each study.\nOpenGWAS: Database of full summary statistics for a large number of traits, available for querying and downloading in a standardised format.\nPsychiatric Genomics Consortium (PGC): Full summary statistics on psychiatric disorders.\nSocial Sciences Genetic Association Consortium (SSGAC): Full summary statistics on social and behavioural traits like education and personality.\nNealelab: Transancestry GWAS from UK Biobank.\nGIANT Consortium: GWAS of anthropomorphic phenotypes (weight and height).\nGlobal Lipids Genetics Consortium: GWAS of lipids.\n\n\n\nFile structure\nSummary statistics are typically provided as a plain-text, tabular data file (columns are usually space or tab delimited). There is no single standard format (for example, see daner, GWAS-VCF, and GWAS-SSF), but most files will look something like the following:\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCHR\nSNP\nPOS\nREF\nALT\nAF\nBETA\nSE\nP\n\n\n1\nrs189107123\n10611\nC\nG\n0.985\n-0.128\n0.0761\n0.0926\n\n\n1\nrs180734498\n13302\nT\nC\n0.118\n0.0389\n0.0278\n0.162\n\n\n1\nrs144762171\n13327\nC\nG\n0.0339\n0.0417\n0.049\n0.394\n\n\n…\n\n\n\n\n\n\n\n\n\n\n\n\nCHR: the chromosome number of symbol. Usually specified as a number (1, 2, 3, …) for GCRh37 or prepended with ‘chr’ for GCRh38 (chr1, chr2, chr3, …)\nSNP: Reference SNP number (RSID) for the genetic marker, or some other unique name. Sometimes listed just using the chromsome and base pair position (CPID) identifier with out without the alleles (e.g., SNP rs189107123 might be called 1:10611 or 1:10611_C_G in some datasets)\nPOS: basepair position in genomic coordinates of the reference genome build. This column is sometimes also labelled as BP.\nREF: reference allele. Usually, but not always, the effect allele for the association. This column is also sometimes labelled A1, allele1, or alleleB\nALT: alternative allele. Usually, but not always, the non-effect allele. This column might also be called A2 or allele0.\nAF: frequency of the reference allele. May be multiple columns if allele frequencies in cases and controls are reported seperately.\nBETA: effect size of the association (substitution effect of each additional copy of the effect allele). For case/control and binary phenotypes, usually the odds ratio (OR) is reported instead.\nSE: standard error of the effect size. When the effect size is an odds ratio, this column usually represents the standard error of log(OR)\nP: p-value of the association\n\nDepending on the software and study design, additional columns might be present or missing.\nThe three most important points to check when processing GWAS summary statistics are:\n\nwhat genome build the summary statistics used? RSIDs and basepair coordinates differ between genome builds, so this can influence merging and look up with other tools.\nwhich allele is the effect allele? There is inconsistency in whether the REF or ALT allele is the effect allele, and even how these columns are labelled. (“Let’s call it the effect allele“)\nwhich strand do the alleles refer to? While the positive strand is usually assumed, some datasets might mix in alleles coded from the reverse complementary strand of DNA (e.g., the alleles for rs180734498 might be reported as REF=A, ALT=G). This causes problems when the two alleles are complementary (C and G, A and T).",
+    "crumbs": [
+      "Home",
+      "Week 10: Working with Genomic Data",
+      "Topic 4:GWAS Resources"
+    ]
+  },
+  {
+    "objectID": "week-10/topic-4.html#genomic-databases",
+    "href": "week-10/topic-4.html#genomic-databases",
+    "title": "GWAS Resources",
+    "section": "Genomic databases",
+    "text": "Genomic databases\nThe National Center for Biotechnology Information (NCBI), run by NIH, has a number of specialised, cross-referenced databases for querying genomic information:\n\ndbSNP: database of SNP variants with information on population frequency and genomic context.\nGene: cross species information on genes.\nClinVar: Genetic variation with clinical relevance to human health\n\nOther useful resources include\n\nOMIM: Online Catalog of Human Genes and Genetic Disorders\ngenomeAD: Aggregation database of exome and genome sequencing datasets.",
+    "crumbs": [
+      "Home",
+      "Week 10: Working with Genomic Data",
+      "Topic 4:GWAS Resources"
+    ]
+  },
+  {
+    "objectID": "week-10/topic-4.html#suggested-read-gwas-paper",
+    "href": "week-10/topic-4.html#suggested-read-gwas-paper",
+    "title": "GWAS Resources",
+    "section": "Suggested Read: GWAS Paper",
+    "text": "Suggested Read: GWAS Paper\nLet’s call it the effect allele: a suggestion for GWAS naming conventions",
+    "crumbs": [
+      "Home",
+      "Week 10: Working with Genomic Data",
+      "Topic 4:GWAS Resources"
+    ]
+  },
+  {
+    "objectID": "week-10/topic-2.html",
+    "href": "week-10/topic-2.html",
+    "title": "Genotyping, sequencing, and profiling",
+    "section": "",
+    "text": "Deoxyribonucleic acid is a large macromolecule composed of antiparallel (going in opposite directions) chains of nucleotides. Each nucleotide consists of a pair of nucleobases (Adenine paired with Thymine, Cytosine paired with Guanine).\n\n\n\n\n\nDNA Structure\nEach DNA molecule is packed into a chromosome. Humans are diploid, with two versions of each chromosome inherited from each parent, and have 22 pairs of autosomes and 1 pair of sex chromosomes). The human genome contains around 3 billion basepairs.\nA portion of the genome contains genes that encode proteins. A gene has a promotor region, which is a DNA sequence that where and how much the gene is expressed. A gene contains a number of exons (coding sequence, determining the amino acide composition of the protein) and introns (non-coding sequence). DNA is transcripted into RNA, which is then spliced into mRNA and then becomes the template for the animo acid chain which folds into a protein.",
+    "crumbs": [
+      "Home",
+      "Week 10: Working with Genomic Data",
+      "Topic 2: Genotyping, sequencing, and profiling"
+    ]
+  },
+  {
+    "objectID": "week-10/topic-2.html#structure-of-dna",
+    "href": "week-10/topic-2.html#structure-of-dna",
+    "title": "Genotyping, sequencing, and profiling",
+    "section": "",
+    "text": "Deoxyribonucleic acid is a large macromolecule composed of antiparallel (going in opposite directions) chains of nucleotides. Each nucleotide consists of a pair of nucleobases (Adenine paired with Thymine, Cytosine paired with Guanine).\n\n\n\n\n\nDNA Structure\nEach DNA molecule is packed into a chromosome. Humans are diploid, with two versions of each chromosome inherited from each parent, and have 22 pairs of autosomes and 1 pair of sex chromosomes). The human genome contains around 3 billion basepairs.\nA portion of the genome contains genes that encode proteins. A gene has a promotor region, which is a DNA sequence that where and how much the gene is expressed. A gene contains a number of exons (coding sequence, determining the amino acide composition of the protein) and introns (non-coding sequence). DNA is transcripted into RNA, which is then spliced into mRNA and then becomes the template for the animo acid chain which folds into a protein.",
+    "crumbs": [
+      "Home",
+      "Week 10: Working with Genomic Data",
+      "Topic 2: Genotyping, sequencing, and profiling"
+    ]
+  },
+  {
+    "objectID": "week-10/topic-2.html#microarrays",
+    "href": "week-10/topic-2.html#microarrays",
+    "title": "Genotyping, sequencing, and profiling",
+    "section": "Microarrays",
+    "text": "Microarrays\nModern DNA genotyping is performed with microarrays. Microarrays contain thousands of labelled probes of short DNA sequences of different genotypes. The target DNA hybridises with the matching probe. Probes are coupled to a dye that is read with a laser. The intensity of the alternative probes is used to cluster each sample to determine the genotype at each locus on the array.\n\nWatch a Microarray Method for Genetic Testing Video here\nBecause microarray genotypes only assay a small portion of the genome, imputation is often used to statistically fill in the non-genotyped portions of the genome. Imputation compares the genotyped target sample to the full genome sequence of a reference dataset. This is effective for variants that are common in the population.",
+    "crumbs": [
+      "Home",
+      "Week 10: Working with Genomic Data",
+      "Topic 2: Genotyping, sequencing, and profiling"
+    ]
+  },
+  {
+    "objectID": "week-10/topic-2.html#sequencing",
+    "href": "week-10/topic-2.html#sequencing",
+    "title": "Genotyping, sequencing, and profiling",
+    "section": "Sequencing",
+    "text": "Sequencing\nIn contrast to genotyping, which only assays around 1 million (&lt; 0.1%) parts of the genome, sequencing captures 10x (for exome sequencing) or 1000x (for whole genome sequencing) the amount of genomic information. While genotyping can only assay genetic variants that have previously been identified, sequencing can assay previously unknown genetic variants. Sequencing is typically peformed by cutting DNA into small fragments, reading each fragment (using different technologies), and then reassembling the sequences using a reference genome.\nExome sequencing captures the exomes of genes (that code proteins) while whole genome sequencing captures most of the genome (usually excluding segements that are difficult to sequence such as repetitive elements or portions of the genome that are near the telomeres or centromeres).\n\n\n\n\n\nMapping reads",
+    "crumbs": [
+      "Home",
+      "Week 10: Working with Genomic Data",
+      "Topic 2: Genotyping, sequencing, and profiling"
+    ]
+  },
+  {
+    "objectID": "week-10/topic-2.html#genomic-coordinates",
+    "href": "week-10/topic-2.html#genomic-coordinates",
+    "title": "Genotyping, sequencing, and profiling",
+    "section": "Genomic coordinates",
+    "text": "Genomic coordinates\n\n\n\n\n\nEvery portion of the genome is assigned a standard coordinate position. Chromosomes were numbered based on their apparent size based on traditional light microscopy. The autosomes are numbered 1-22 and the allosomes (X = 23, Y = 24, MT = 25). Within each chromosome, basepair positions are counted from one end of the chromosome to the other. As more is learned about the structure of the genome, the coordinate system gets periodically updated as a “build” of the genome. Most datasets currently available use a build called “GRCh37” (Genome Reference Consortium Human Build 37) or “hg19” (Human Genome Issue HG-19). More recent datasets have moved to a new build, called “GRCh38/hg38“.",
+    "crumbs": [
+      "Home",
+      "Week 10: Working with Genomic Data",
+      "Topic 2: Genotyping, sequencing, and profiling"
+    ]
+  },
+  {
+    "objectID": "week-10/index.html",
+    "href": "week-10/index.html",
+    "title": "Overview",
+    "section": "",
+    "text": "Choose a topic or resource to open its page.\n\n\nTopic 1: Genomic data: What is it and how to analyse it→ Topic 2: Genotyping, sequencing, and profiling→ Topic 3: Genome-wide association studies→ Topic 4: GWAS Resources→ Part 2: Ethics and governance for digital disease surveillance→\nFor the final week of the course, we will look at an application of data science within genomics. Namely we will look towards gaining an understanding of the topic of genome wide association studies (GWAS).",
+    "crumbs": [
+      "Home",
+      "Week 10: Working with Genomic Data",
+      "Overview"
+    ]
+  },
+  {
+    "objectID": "week-10/index.html#learning-outcomes",
+    "href": "week-10/index.html#learning-outcomes",
+    "title": "Overview",
+    "section": "Learning outcomes",
+    "text": "Learning outcomes\n\nUnderstand how genomic data is collected and processed\nLearn what methods are used to analyse genomic data\nConduct a small portion of a genome-wide association study (GWAS)\nUnderstand the format of GWAS summary statistics and where to obtain them",
+    "crumbs": [
+      "Home",
+      "Week 10: Working with Genomic Data",
+      "Overview"
+    ]
+  },
+  {
+    "objectID": "week-9/readings.html",
+    "href": "week-9/readings.html",
+    "title": "Reading: COVID and cause of death",
+    "section": "",
+    "text": "Required pre-reading for the session on the 19th of November will be:\nArmstrong D. (2021). The COVID-19 pandemic and cause of death. Sociology of health & illness, 43(7), 1614–1626. https://doi.org/10.1111/1467-9566.13347\nChapter by David Armstrong (PDF)\nAnd here is a prompt from Dr Perry, to guide your reading:\nIn this article, sociologist David Armstrong discusses, the complexity of death attribution – specifically during the covid 19 pandemic. A time, lest we forget, when ‘science’, ‘data’, and the very existence of a pandemic at all was subject to intense public scrutiny. He does this through an inquiry that foregrounds the sociology and the history of death certificates in the production of data.\nI think the article is nicely written, but those new to social sciences might find it a little dense. Keep in mind that Armstrong is trying to show the importance of the various social realities that shape the production of data. That is, try to think about the complex and often fraught ways in which, seemingly ‘solid’ data are constructed.\nA foundation of ‘evidence-based medicine’ is that medical data will guide us to more precise, and safer medicine. This article shows that even seemingly straight forward knowledge claims based upon healthcare data “how many people have died  of covid-19” can be tricky.\nNote how Armstrong shows that a decision was made to reorganise the ways that deaths were recorded in order that death certificates would produce more data about deaths with covid. Think about how such decisions are made, and according to what logics? Unchanged, the data would show that covid-19 was having a negligible effect on mortality. Does this change the way we think about the data we are using to know about the world? Should it? As we get and use more and more data do the processes that shape its production grow more or less important?\n\n\n\n Back to top",
+    "crumbs": [
+      "Home",
+      "Week 9: Data Ownership",
+      "Reading: COVID and cause of death"
+    ]
+  },
+  {
+    "objectID": "week-9/index.html",
+    "href": "week-9/index.html",
+    "title": "Overview",
+    "section": "",
+    "text": "Choose a topic or resource to open its page.\n\n\nReading: COVID and cause of death→ Reading: Data and ethics→\nThis week we will delve into more societal issues around the gathering and analysis of health data, with our guest speaker, Dr. Max Perry. Additionally, we will have Dr. Suzanne Goopy, brining to the table some ethical issues and concerns in health and biomedical contexts.",
+    "crumbs": [
+      "Home",
+      "Week 9: Data Ownership",
+      "Overview"
+    ]
+  },
+  {
+    "objectID": "week-9/index.html#structure-of-this-week",
+    "href": "week-9/index.html#structure-of-this-week",
+    "title": "Overview",
+    "section": "Structure of this week",
+    "text": "Structure of this week\n\nThursday the 19th of November: Guest lecture, followed by a Q&A &lt;&lt;&lt;&lt;&lt;&lt;&lt; HEAD\nFriday the 20th of November: Guest lecture, followed by a Q&A\nFriday the 20th of November: Guest lecture, followed by a Q&A Ethical thinking when working with health data (slides) &gt;&gt;&gt;&gt;&gt;&gt;&gt; parent of 3e80d3a (deteleting unnecesary folders)",
+    "crumbs": [
+      "Home",
+      "Week 9: Data Ownership",
+      "Overview"
+    ]
+  },
+  {
+    "objectID": "week-8/readings-friday.html",
+    "href": "week-8/readings-friday.html",
+    "title": "Part 1 - Ethics and governance for digital disease surveillance",
+    "section": "",
+    "text": "Required Readings\nMichelle M. Mello and C. Jason Wang. Ethics and governance for digital disease surveillance. Science, 2020. 368, 951-954.\n&lt;&lt;&lt;&lt;&lt;&lt;&lt; HEAD Ethics and governance fordigital disease surveillance (PDF) ======= Ethics and governance for digital disease surveillance (PDF)\nSlides Ethics and governance (slides) &gt;&gt;&gt;&gt;&gt;&gt;&gt; parent of 3e80d3a (deteleting unnecesary folders)\n\n\n\n Back to top",
     "crumbs": [
       "Home",
       "Week 8: AI in Health and Medicine and Ethics and governance for digital disease surveillance",
-      "Thursday seminar: AI in Health and Medicine"
+      "Friday Seminar: Part 1- Ethics and governance for digital disease surveillance"
+    ]
+  },
+  {
+    "objectID": "week-7/topic-3.html",
+    "href": "week-7/topic-3.html",
+    "title": "Improving Healthcare Processes",
+    "section": "",
+    "text": "The Scottish Approach to Service Design (SAtSD) is based on a collaborative, inclusive and ethical approach. The resources provided by the Scottish Government state that:\n\nDoing research in an ethical manner ensures that:\n\nparticipants are safe\nresearchers are safe\nresearch is valid (objectivity and integrity)\nresearch is lawful and transparent\nresearch is inclusive and respectful’\n\n\nFurther information is available from the Digital Office again with the emphasis on ethical approaches which can include conducting a Data Protection Impact Assessment (DPIA) also encouraged by the Information Commissioner’s Office. An example of their Regulatory Sandbox activity with JISC looked at student support and wellbeing.\nDuring the Covid-19 pandemic, many countries rapidly developed contact tracing apps. The NHS Scotland Test and Protect app focused on Transparency – Evidence, Ethics and Impact. An article by Dr Pagliari in the Journal of Global Health considered the ethics and value of these apps.\n\n\n\n Back to top",
+    "crumbs": [
+      "Home",
+      "Week 7: Improving Healthcare Processes & Integrating Health Data",
+      "Topic 3: Improving Healthcare Processes"
+    ]
+  },
+  {
+    "objectID": "week-7/topic-1.html",
+    "href": "week-7/topic-1.html",
+    "title": "Computational Methods for Improving Healthcare Processes",
+    "section": "",
+    "text": "What is process modelling, and how can one use process modelling methods to gain insight into care pathways, hospital practices and other important processes in healthcare? In this topic you will be introduced to some of the most popular languages for modelling healthcare processes, you will learn how simulation and verification techniques can be used to inform healthcare process improvement initiatives, and you will find out about recent developments around mining health processes from data.",
+    "crumbs": [
+      "Home",
+      "Week 7: Improving Healthcare Processes & Integrating Health Data",
+      "Topic 1: Computational Methods for Improving Healthcare Processes"
+    ]
+  },
+  {
+    "objectID": "week-7/topic-1.html#overview",
+    "href": "week-7/topic-1.html#overview",
+    "title": "Computational Methods for Improving Healthcare Processes",
+    "section": "",
+    "text": "What is process modelling, and how can one use process modelling methods to gain insight into care pathways, hospital practices and other important processes in healthcare? In this topic you will be introduced to some of the most popular languages for modelling healthcare processes, you will learn how simulation and verification techniques can be used to inform healthcare process improvement initiatives, and you will find out about recent developments around mining health processes from data.",
+    "crumbs": [
+      "Home",
+      "Week 7: Improving Healthcare Processes & Integrating Health Data",
+      "Topic 1: Computational Methods for Improving Healthcare Processes"
+    ]
+  },
+  {
+    "objectID": "week-7/topic-1.html#modelling-analysing-and-discovering-healthcare-processes",
+    "href": "week-7/topic-1.html#modelling-analysing-and-discovering-healthcare-processes",
+    "title": "Computational Methods for Improving Healthcare Processes",
+    "section": "Modelling, Analysing and Discovering Healthcare Processes",
+    "text": "Modelling, Analysing and Discovering Healthcare Processes\nWatch the following 4 videos to find out what computational methods can be used to model healthcare processes, to analyse them and to automatically discovering them based on existing data.\nhttps://media.ed.ac.uk/media/1_eirigrks\nLink to the transcript\nhttps://media.ed.ac.uk/media/1_act9hmop\nLink to the transcript\nhttps://media.ed.ac.uk/media/1_egrcbvzy\nLink to the transcript\nhttps://media.ed.ac.uk/media/1_i881krdz\nLink to the transcript",
+    "crumbs": [
+      "Home",
+      "Week 7: Improving Healthcare Processes & Integrating Health Data",
+      "Topic 1: Computational Methods for Improving Healthcare Processes"
+    ]
+  },
+  {
+    "objectID": "week-6/topic-3.html",
+    "href": "week-6/topic-3.html",
+    "title": "Embedding Ethics into Data Sharing",
+    "section": "",
+    "text": "Health data is also being captured outside of the medical encounter, particularly from the digital exhaust trails we leave behind when we interact with online services and technologies. These may be harder to monitor and regulate. For now, pause and think about these questions.\n\nHow comfortable would you be with your medical data being shared with researchers, with government analysts, or with companies?\nWould you be willing to accept the risk that even anonymised data could in theory be used to identify you?\nWhat types of data use do you think should require your explicit consent?\nAnd when is it ethical to routinely capture health data for public benefit?\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Home",
+      "Week 6: Machine Learning & Analysing Clinical Text",
+      "Topic 3: Embedding Ethics into Data Sharing"
+    ]
+  },
+  {
+    "objectID": "week-6/topic-1.html",
+    "href": "week-6/topic-1.html",
+    "title": "Machine Learning",
+    "section": "",
+    "text": "What is machine learning, what can it do and what can it not do for biomedicine and healthcare? In this topic you will be introduced to two main types of machine learning, i.e. supervised and unsupervised learning, you will find out about some recent success in using machine learning methods in health, and you will learn how it relates to artificial intelligence and other topics covered in this course.",
+    "crumbs": [
+      "Home",
+      "Week 6: Machine Learning & Analysing Clinical Text",
+      "Topic 1: Machine Learning"
+    ]
+  },
+  {
+    "objectID": "week-6/topic-1.html#overview",
+    "href": "week-6/topic-1.html#overview",
+    "title": "Machine Learning",
+    "section": "",
+    "text": "What is machine learning, what can it do and what can it not do for biomedicine and healthcare? In this topic you will be introduced to two main types of machine learning, i.e. supervised and unsupervised learning, you will find out about some recent success in using machine learning methods in health, and you will learn how it relates to artificial intelligence and other topics covered in this course.",
+    "crumbs": [
+      "Home",
+      "Week 6: Machine Learning & Analysing Clinical Text",
+      "Topic 1: Machine Learning"
+    ]
+  },
+  {
+    "objectID": "week-6/topic-1.html#supervised-and-unsupervised-learning",
+    "href": "week-6/topic-1.html#supervised-and-unsupervised-learning",
+    "title": "Machine Learning",
+    "section": "Supervised and Unsupervised Learning",
+    "text": "Supervised and Unsupervised Learning\nWatch the following 4 videos to find out what machine learning is, and what methods are used in supervised and unsupervised learning for health.\nIntroduction to Machine Learning\nTranscript\nSupervised Learning\nTranscript\nUnsupervised Learning\nTranscript\nMachine Learning in Healthcare\nTranscript",
+    "crumbs": [
+      "Home",
+      "Week 6: Machine Learning & Analysing Clinical Text",
+      "Topic 1: Machine Learning"
+    ]
+  },
+  {
+    "objectID": "week-6/topic-1.html#case-study-of-machine-learning-in-medicine",
+    "href": "week-6/topic-1.html#case-study-of-machine-learning-in-medicine",
+    "title": "Machine Learning",
+    "section": "Case Study of Machine Learning in Medicine",
+    "text": "Case Study of Machine Learning in Medicine\nOne of the biggest success stories of machine learning in healthcare involves the use of deep learning methods for diagnosis and referral in retinal disease, which was the result of a collaboration between Moorfields Eye Hospital NHS Foundation Trust, the UCL Institute of Ophthalmology and DeepMind Health. Researchers from these organisations worked together to apply a novel deep learning architecture to a set of thousands of historic de-personalised OCT eye scans to identify signs of eye disease and recommend how patients should be referred for care. The results, which were published online in Nature Medicine, show that the AI system can recommend the correct referral decision for over 50 eye diseases with 94% accuracy, matching world-leading eye experts. This high level of accuracy is a major breakthrough, and shows great potential for helping doctors spot conditions earlier and quickly prioritise patients who need urgent treatment.\nIt is still early days, however, and the next step is to go through clinical trials to explore how this technology might improve patient care in practice, and regulatory approval before it can be used in hospitals and other clinical settings.\nReading based on content on Moorfields Eye Hospital website, where one can find further information and videos.",
+    "crumbs": [
+      "Home",
+      "Week 6: Machine Learning & Analysing Clinical Text",
+      "Topic 1: Machine Learning"
+    ]
+  },
+  {
+    "objectID": "week-6/topic-1.html#artificial-intelligence-is-more-than-machine-learning",
+    "href": "week-6/topic-1.html#artificial-intelligence-is-more-than-machine-learning",
+    "title": "Machine Learning",
+    "section": "Artificial Intelligence is more than Machine Learning",
+    "text": "Artificial Intelligence is more than Machine Learning\nThe term “Artificial Intelligence” is sometimes used as a synonym for Machine Learning. However, Artificial Intelligence (AI) is a much broader field than Machine Learning (ML). This reading aims to demystify what AI is and how it relates to ML.\nIn their seminal book “Artificial Intelligence: A Modern Approach”, Russell and Norvig explain that there are four approaches or types of definitions for AI:\n\nSystems that act like humans: The authors describe this as “the Turing Test approach”, and they point out that a machine would need to possess a range of capabilities, including among others: natural language processing, to allow successful communication in English or some other human language; computer vision, to perceive objects; and robotics, to manipulate objects and move around.\nSystems that think like humans: This is the cognitive modelling approach to AI, where essentially we’re trying to get inside the actual working of human mind and then replicate this in a machine. In order to construct precise and testable theories of the workings of the human mind, the interdisciplinary field of cognitive science brings together computer models from AI and experimental techniques from psychology.\nSystems that think rationally: This is the “laws of thought” approach, where we create intelligent systems by making precise statements about all kinds of things in the world and about the relations among them. In order to make these statements and make inferences based on them, the field of logic is typically used, tracing all the way back to the Greek philosopher Aristotle.\nSystems that act rationally: This is the “rational agent” approach to AI. A computer agent is more than just a computer program, in the sense that it can operate under autonomous control, perceive its environment, adapt to changes, take on another’s goals, etc. A rational agent is one that acts with the objective to achieve the best possible outcome.\n\nWhen looking at the history of AI (it all started in the 50s!), one can identify two key eras or schools of thought. The first era (between the 1950s and late 1980s), which is also referred to as symbolic AI or “good old-fashioned AI”, was dominated by the logic-based or rule-based approach. Expert systems were a prominent technology at the time, capturing facts and rules about the world, and deducing new information. MYCIN was one of the most influential medical expert systems during that era, and it was designed to identify bacteria causing severe infections, such as bacteremia and meningitis, and to recommend antibiotics, with the dosage adjusted for the patient’s body weight. The first era of AI ended with a so-called “AI winter” around the early 90s.\nWe are currently undergoing the second era or “spring” of AI, where machine learning is the main area of focus. This is not only because of recent advances in computational methods and algorithms, but perhaps more importantly because of the vast amounts of data that are now available for training machine learning systems. Machine learning methods are used across different areas and topics discussed in this course, such as medical imaging and natural language processing.\n\nDistinguishing hype from reality – Or what history can teach us\nThe AI winter of the early 90s was not a result of slow research progress or poor results, but rather the result of hype and overselling of AI in popular media. The hype in the press in the 80s sparkled public curiosity but also led to unfounded and overly optimistic predictions by observers. AI researchers tried to warn the business community and the media about the over-inflated promises and high expectations, but the hype continued, leading to disappointment, disillusionment and ultimately reduced research funding for AI.\nToday, we are undergoing an AI spring, with increased AI funding, commercial uptake, public interest and enthusiasm in the media. AI researchers, including researchers in AI in Medicine, have raised concerns around unrealistic promises and expectations, and have warned that a new AI winter might be triggered. Let’s see what the future brings…",
+    "crumbs": [
+      "Home",
+      "Week 6: Machine Learning & Analysing Clinical Text",
+      "Topic 1: Machine Learning"
+    ]
+  },
+  {
+    "objectID": "week-6/topic-1.html#bonus-content-the-state-of-artificial-intelligence-in-medicine",
+    "href": "week-6/topic-1.html#bonus-content-the-state-of-artificial-intelligence-in-medicine",
+    "title": "Machine Learning",
+    "section": "Bonus Content: The State of Artificial Intelligence in Medicine",
+    "text": "Bonus Content: The State of Artificial Intelligence in Medicine\nWatch this optional video by Stanford Medicine to find out what experts in AI in Medicine think about the present and future of this field.",
+    "crumbs": [
+      "Home",
+      "Week 6: Machine Learning & Analysing Clinical Text",
+      "Topic 1: Machine Learning"
     ]
   },
   {
@@ -1608,39 +1920,358 @@
     ]
   },
   {
-    "objectID": "week-8/readings-friday.html",
-    "href": "week-8/readings-friday.html",
-    "title": "Part 1 - Ethics and governance for digital disease surveillance",
+    "objectID": "week-6/index.html",
+    "href": "week-6/index.html",
+    "title": "Overview",
     "section": "",
-    "text": "Required Readings\nMichelle M. Mello and C. Jason Wang. Ethics and governance for digital disease surveillance. Science, 2020. 368, 951-954.\nEthics and governance fordigital disease surveillance (PDF)\n\n\n\n Back to top",
+    "text": "Choose a topic or resource to open its page.\n\n\nTopic 1: Machine Learning→ Topic 2: Analysing Clinical Text→ Topic 3: Embedding Ethics into Data Sharing→\nThis week you will learn about machine learning, and you will also be introduced to key methods for analysing clinical text.",
+    "crumbs": [
+      "Home",
+      "Week 6: Machine Learning & Analysing Clinical Text",
+      "Overview"
+    ]
+  },
+  {
+    "objectID": "week-6/index.html#learning-outcomes",
+    "href": "week-6/index.html#learning-outcomes",
+    "title": "Overview",
+    "section": "Learning Outcomes",
+    "text": "Learning Outcomes\nBy the end of the week you will be able to:\n\nExplain what machine learning is and how it relates to artificial intelligence, and argue about threats and opportunities brought to the healthcare sector\nDescribe and compare supervised to unsupervised learning methods\nDiscuss key tasks in natural language processing\nDescribe computational methods used for analysing clinical text",
+    "crumbs": [
+      "Home",
+      "Week 6: Machine Learning & Analysing Clinical Text",
+      "Overview"
+    ]
+  },
+  {
+    "objectID": "week-6/index.html#structure-of-this-weeks-materials",
+    "href": "week-6/index.html#structure-of-this-weeks-materials",
+    "title": "Overview",
+    "section": "Structure of this week’s materials",
+    "text": "Structure of this week’s materials\n\nMachine Learning: 1 reading and 5 videos\nAnalysing Clinical Text: 1 reading and 3 videos\nEmbedding Ethics into Data Sharing: 4 questions for reflection",
+    "crumbs": [
+      "Home",
+      "Week 6: Machine Learning & Analysing Clinical Text",
+      "Overview"
+    ]
+  },
+  {
+    "objectID": "week-6/topic-2.html",
+    "href": "week-6/topic-2.html",
+    "title": "Analysing Clinical Text",
+    "section": "",
+    "text": "There is a large volume of health data captured in natural language (e.g. in clinical notes and referral letters), but its computer-based analysis is not that straightforward. In this topic you will be introduced to natural language processing, which is a subfield of linguistics, computer science, information engineering, and artificial intelligence, concerned with how to program computers to process and analyse large amounts of natural language data. You will learn about key tasks in natural language processing and computational methods used.\nNatural Language Processing: Key Tasks and Computational Methods\nWatch the following 3 videos to learn about examples of natural language data in the health sector, and to find out more about the area of natural language processing, and the computational methods used for key tasks.\nIntroduction to Clinical Text\nTranscript\nNatural Language Processing Tasks\nTranscript\nMethods for Analysing Clinical Text\nTranscript",
+    "crumbs": [
+      "Home",
+      "Week 6: Machine Learning & Analysing Clinical Text",
+      "Topic 2: Analysing Clinical Text"
+    ]
+  },
+  {
+    "objectID": "week-6/topic-2.html#overview",
+    "href": "week-6/topic-2.html#overview",
+    "title": "Analysing Clinical Text",
+    "section": "",
+    "text": "There is a large volume of health data captured in natural language (e.g. in clinical notes and referral letters), but its computer-based analysis is not that straightforward. In this topic you will be introduced to natural language processing, which is a subfield of linguistics, computer science, information engineering, and artificial intelligence, concerned with how to program computers to process and analyse large amounts of natural language data. You will learn about key tasks in natural language processing and computational methods used.\nNatural Language Processing: Key Tasks and Computational Methods\nWatch the following 3 videos to learn about examples of natural language data in the health sector, and to find out more about the area of natural language processing, and the computational methods used for key tasks.\nIntroduction to Clinical Text\nTranscript\nNatural Language Processing Tasks\nTranscript\nMethods for Analysing Clinical Text\nTranscript",
+    "crumbs": [
+      "Home",
+      "Week 6: Machine Learning & Analysing Clinical Text",
+      "Topic 2: Analysing Clinical Text"
+    ]
+  },
+  {
+    "objectID": "week-7/index.html",
+    "href": "week-7/index.html",
+    "title": "Overview",
+    "section": "",
+    "text": "Choose a topic or resource to open its page.\n\n\nTopic 1: Computational Methods for Improving Healthcare Processes→ Topic 2: Integrating Health Data→ Topic 3: Improving Healthcare Processes→\nThis week you will be introduced to process modelling methods and you will learn about the RDF approach to integrating healthcare data.",
+    "crumbs": [
+      "Home",
+      "Week 7: Improving Healthcare Processes & Integrating Health Data",
+      "Overview"
+    ]
+  },
+  {
+    "objectID": "week-7/index.html#learning-outcomes",
+    "href": "week-7/index.html#learning-outcomes",
+    "title": "Overview",
+    "section": "Learning Outcomes",
+    "text": "Learning Outcomes\nBy the end of the week you will be able to:\n\nExplain visual representations of healthcare processes, including BPMN and PROforma\nDiscuss computational methods for analysing and discovering processes based on existing data\nDescribe data captured in the RDF data model and discuss the advantages that it brings to merging biomedical datasets\nArgue about the value that ontologies bring in the precision medicine era",
+    "crumbs": [
+      "Home",
+      "Week 7: Improving Healthcare Processes & Integrating Health Data",
+      "Overview"
+    ]
+  },
+  {
+    "objectID": "week-7/index.html#structure-of-this-weeks-materials",
+    "href": "week-7/index.html#structure-of-this-weeks-materials",
+    "title": "Overview",
+    "section": "Structure of this week’s materials",
+    "text": "Structure of this week’s materials\n\nComputational Methods for Improving Healthcare Processes: 1 reading, 4 videos\nIntegrating Health Data: 1 reading, 4 videos",
+    "crumbs": [
+      "Home",
+      "Week 7: Improving Healthcare Processes & Integrating Health Data",
+      "Overview"
+    ]
+  },
+  {
+    "objectID": "week-7/topic-2.html",
+    "href": "week-7/topic-2.html",
+    "title": "Integrating Health Data",
+    "section": "",
+    "text": "In order to realise the full potential of data science in health, it is imperative that we integrate data across different areas, organisations and countries. But integrating health data has been a key challenge for many years. In this topic you will be introduced to the graph data model and ontologies, which effectively address this challenge.",
+    "crumbs": [
+      "Home",
+      "Week 7: Improving Healthcare Processes & Integrating Health Data",
+      "Topic 2: Integrating Health Data"
+    ]
+  },
+  {
+    "objectID": "week-7/topic-2.html#overview",
+    "href": "week-7/topic-2.html#overview",
+    "title": "Integrating Health Data",
+    "section": "",
+    "text": "In order to realise the full potential of data science in health, it is imperative that we integrate data across different areas, organisations and countries. But integrating health data has been a key challenge for many years. In this topic you will be introduced to the graph data model and ontologies, which effectively address this challenge.",
+    "crumbs": [
+      "Home",
+      "Week 7: Improving Healthcare Processes & Integrating Health Data",
+      "Topic 2: Integrating Health Data"
+    ]
+  },
+  {
+    "objectID": "week-7/topic-2.html#addressing-challenges-to-data-integration-through-ontologies-and-the-graph-data-model",
+    "href": "week-7/topic-2.html#addressing-challenges-to-data-integration-through-ontologies-and-the-graph-data-model",
+    "title": "Integrating Health Data",
+    "section": "Addressing Challenges to Data Integration through Ontologies and the Graph Data Model",
+    "text": "Addressing Challenges to Data Integration through Ontologies and the Graph Data Model\nWatch the following 3 videos to find out about the main challenges to integrating health data, and to learn how ontologies and the graph data model can effectively address these challenges.\nhttps://media.ed.ac.uk/media/1_tf4ftpp5\nTranscript.\nhttps://media.ed.ac.uk/media/1_ut4sgw74\nTranscript.\nhttps://media.ed.ac.uk/media/1_ckezvjlp\nTranscript.",
+    "crumbs": [
+      "Home",
+      "Week 7: Improving Healthcare Processes & Integrating Health Data",
+      "Topic 2: Integrating Health Data"
+    ]
+  },
+  {
+    "objectID": "week-7/topic-2.html#optional-reading-health-related-linked-open-data",
+    "href": "week-7/topic-2.html#optional-reading-health-related-linked-open-data",
+    "title": "Integrating Health Data",
+    "section": "Optional Reading: Health-Related Linked Open Data",
+    "text": "Optional Reading: Health-Related Linked Open Data\nOver the past 15 years, there has been a worldwide effort to capture data following the RDF model. Back in the early days, people used to refer to such data as “semantic web data”, while lately the term “linked data” is more common.\nTim Berners-Lee, the inventor of the World Wide Web, has been the driving force behind this worldwide effort towards linked open data. There has been some progress across several countries, albeit somewhat slow. The following image, commonly referred to as the Linked Open Data Cloud, shows connections between existing linked open datasets. By clicking on it, you can explore data across a range of topics, including the life sciences.\n\nIn the UK, and in Scotland in particular, there has been an effort to make data available in a range of representation formalisms, including RDF. The Scottish Government Statistics website, https://statistics.gov.scot/ for example, includes a large number of datasets in health and social care that are available in N-Triples, an RDF serialisation format that is very similar to Turtle.",
+    "crumbs": [
+      "Home",
+      "Week 7: Improving Healthcare Processes & Integrating Health Data",
+      "Topic 2: Integrating Health Data"
+    ]
+  },
+  {
+    "objectID": "week-7/topic-2.html#sparql-querying",
+    "href": "week-7/topic-2.html#sparql-querying",
+    "title": "Integrating Health Data",
+    "section": "SPARQL Querying",
+    "text": "SPARQL Querying\nWe can query RDF data to get information of interest. The language for querying RDF data is calledSPARQL, which stands for SPARQL Protocol And RDF Query Language.\n\n1. SPARQL Query Form\nThe basic form of SPARQL queries is as follows:\nSELECT ...\nWHERE {...}\nIn the SELECT-part we specify what results we want to get, in other words the variables that we are interested in. In the WHERE-part we specify the conditions for the data of interest. This is in the form of triple or graph patterns.\n\n\n2. Triple patterns\nTriple patternshelp us select triples from a given RDF graph. Just like RDF is built on the concept of a triple, consisting of subject, predicate, and object, SPARQL is built upon the concept of triple pattern, which is also written as subject, predicate, and object (remember – in this order!), and has to be terminated with a full stop. The difference between RDF triples and SPARQL triple patterns is that a SPARQL triple pattern can include variables: any or all of the subject, predicate, and object values in a triple pattern can be a variable.\nLet’s look at an example. Suppose that we have the following triple pattern:\n\n\n\n\n\nIn this triple pattern, &lt;http://dbpedia.org/resource/Royal_Infirmary_of_Edinburgh&gt; is the subject, &lt;http://xmlns.com/foaf/0.1/name&gt; is the predicate and ?n is the object. The ? symbol in front of “n” signifies that this is a variable.\nSo how do triple patterns help us select triples from a given RDF graph? Suppose that we have an RDF dataset that consists of the following triples:\n\nWhen using the above triple pattern against this RDF dataset, it would be matched against the second triple (as the subject in the triple pattern matches the subject in this triple, and the predicate in the triple pattern also matches the predicate in this triple), and hence the n-variable would be matched with “Royal Infirmary of Edinburgh”.\n\nA simple SPARQL query example\nAnd how can we get the results for the n-variable? By specifying the SELECT-part of our query to include the n-variable. So a SPARQL query that gives us the name of &lt;http://dbpedia.org/resource/Royal_Infirmary_of_Edinburgh&gt; should look like this:\n\nThe result of this query will be: “Royal Infirmary of Edinburgh”\nNote that we re using the same variable name (i.e. “?n”) in the SELECT- and the WHERE- part. Note also that we could have given the variable any name we wanted, such as “?var”, “?name” or “?RIE_name”.\n\n\n\n3. Graph patterns\nA graph pattern is a collection of triple patterns, enclosed in { }.\nLet’s look at an example. Suppose that we have the following graph pattern:\n\nThis consists of two triple patterns:\n?h &lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#type&gt; &lt;http://schema.org/Hospital&gt; .\n?h &lt;http://xmlns.com/foaf/0.1/name&gt; ?n .\nNote that by using the same variable ?h in both triple patterns in the above graph pattern, we are asking for the same h-thing to be a hospital and to have name ?n.\nIf we used this graph pattern against the previous RDF dataset, it would be matched against the following two sets of triples:\n\nTo be more precise, in the first set of triples, ?h would be matched with &lt;http://dbpedia.org/resource/Royal_Infirmary_of_Edinburgh&gt; and ?n would be matched with “Royal Infirmary of Edinburgh” .\nWe can use the above graph pattern in a SPARQL query to get information of interest. Let’s look at two possible variations:\n\nSPARQL query - version 1\nSuppose that we are interested in the names of all hospitals in our dataset. The SPARQL query for this is as follows:\n\nThe results of this query will be:\n\"Royal Infirmary of Edinburgh\"\n\"Aberdeen Royal Infirmary\"\n\n\nSPARQL query - version 2\nNow suppose that we are interested in the names and URIs of all hospitals in our dataset. The SPARQL query for this is as follows:\n\nThe results of this query will be:\n“Royal Infirmary of Edinburgh” &lt;http://dbpedia.org/resource/Royal_Infirmary_of_Edinburgh&gt;\n“Aberdeen Royal Infirmary” &lt;http://dbpedia.org/resource/Aberdeen_Royal_Infirmary&gt;\n\n\nGraph patterns need to be fully matched\nNote that for a graph pattern to be matched, all its triple patterns need to be patched with the data. Let’s illustrate this with an example. Suppose that we want to run the same SPARQL query as above against the following dataset:\n\nThe results of this query will still be:\n\"Royal Infirmary of Edinburgh\" &lt;http://dbpedia.org/resource/Royal_Infirmary_of_Edinburgh&gt;\n\"Aberdeen Royal Infirmary\" &lt;http://dbpedia.org/resource/Aberdeen_Royal_Infirmary&gt;\nWhy is that? In other words, why will information for University Hospital Heidelberg not be returned? Because there is no triple in this dataset where the first triple pattern ( i.e. ?h &lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#type&gt; &lt;http://schema.org/Hospital&gt; .) can be matched against &lt;http://dbpedia.org/resource/University_Hospital_Heidelberg&gt; .",
+    "crumbs": [
+      "Home",
+      "Week 7: Improving Healthcare Processes & Integrating Health Data",
+      "Topic 2: Integrating Health Data"
+    ]
+  },
+  {
+    "objectID": "week-7/topic-2.html#bonus-content-professor-aileen-keel",
+    "href": "week-7/topic-2.html#bonus-content-professor-aileen-keel",
+    "title": "Integrating Health Data",
+    "section": "Bonus Content: Professor Aileen Keel",
+    "text": "Bonus Content: Professor Aileen Keel\nProfessor Aileen Keel is the Director of the Innovative Healthcare Delivery Programme and former Deputy Chief Medical Officer for Scotland. In this interview, she is talking about the Innovative Healthcare Delivery Programme, which seeks to realise the vision of linking NHS Scotland’s rich data assets and deliver value rapidly to patients, healthcare professionals, and the wider NHS.\nhttps://media.ed.ac.uk/media/1_e06xrjmv",
+    "crumbs": [
+      "Home",
+      "Week 7: Improving Healthcare Processes & Integrating Health Data",
+      "Topic 2: Integrating Health Data"
+    ]
+  },
+  {
+    "objectID": "week-8/index.html",
+    "href": "week-8/index.html",
+    "title": "Overview",
+    "section": "",
+    "text": "Choose a topic or resource to open its page.\n\n\nAI in Health and Medicine→\nThis week’s topic has been curated by Dr Ahmar Shah, a Chancellor’s Fellow, Senior Research Fellow, and Director of Innovation at the Centre for Medical Informatics of the University of Edinburgh.",
     "crumbs": [
       "Home",
       "Week 8: AI in Health and Medicine and Ethics and governance for digital disease surveillance",
-      "Friday Seminar: Part 1- Ethics and governance for digital disease surveillance"
-    ]
-  },
-  {
-    "objectID": "week-9/index.html",
-    "href": "week-9/index.html",
-    "title": "Overview",
-    "section": "",
-    "text": "Choose a topic or resource to open its page.\n\n\nReading: COVID and cause of death→ Reading: Data and ethics→\nThis week we will delve into more societal issues around the gathering and analysis of health data, with our guest speaker, Dr. Max Perry. Additionally, we will have Dr. Suzanne Goopy, brining to the table some ethical issues and concerns in health and biomedical contexts.",
-    "crumbs": [
-      "Home",
-      "Week 9: Data Ownership",
       "Overview"
     ]
   },
   {
-    "objectID": "week-9/index.html#structure-of-this-week",
-    "href": "week-9/index.html#structure-of-this-week",
+    "objectID": "week-8/index.html#structure-of-this-week",
+    "href": "week-8/index.html#structure-of-this-week",
     "title": "Overview",
     "section": "Structure of this week",
-    "text": "Structure of this week\n\nThursday the 19th of November: Guest lecture, followed by a Q&A\nFriday the 20th of November: Guest lecture, followed by a Q&A",
+    "text": "Structure of this week\n\nGuest lecture, followed by a Q&A",
+    "crumbs": [
+      "Home",
+      "Week 8: AI in Health and Medicine and Ethics and governance for digital disease surveillance",
+      "Overview"
+    ]
+  },
+  {
+    "objectID": "week-8/readings.html",
+    "href": "week-8/readings.html",
+    "title": "AI in Health and Medicine - readings",
+    "section": "",
+    "text": "Required Readings\nPranav Rajpurkar, Emma Chen, Oishi Banerjee, and Eric J Topol. AI in health and medicine. Nature Medicine, 2022. 28, 31-38. \nAI in Health and Medicine (PDF)\nSyed Ahmar Shah, Carmelo Velardo, Andrew Farmer, and Lionel Tarassenko. Exacerbations in Chronic Obstructive Pulmonary Disease: Identification and Prediction Using a Digital Health System. Journal of Medical Internet Research, 2017. 19:e69.\nExacerbations in COPD\n&lt;&lt;&lt;&lt;&lt;&lt;&lt; HEAD Slides AI in Health and Medicine (slides) ======= Slides AI in Health and Medicine (slides) &gt;&gt;&gt;&gt;&gt;&gt;&gt; parent of 3e80d3a (deteleting unnecesary folders)\n\n\n\n Back to top",
+    "crumbs": [
+      "Home",
+      "Week 8: AI in Health and Medicine and Ethics and governance for digital disease surveillance",
+      "Thursday seminar: AI in Health and Medicine"
+    ]
+  },
+  {
+    "objectID": "week-9/readings-friday.html",
+    "href": "week-9/readings-friday.html",
+    "title": "Data and ethics",
+    "section": "",
+    "text": "Required pre-reading for the session on the 20th of November will be:\nL. Marryat et al.. “If it’s gonnae make things better then I don’t have any issue”: Perspectives ofPeople Who Use Drugs on the Use of Routinely-Collected Data for Research. International Journal of Population Data Science, 2026 11(1).\n“If it’s gonnae make things better then I don’t have any issue”: Perspectives of People Who Use Drugs on the Use of Routinely-Collected Data for Research (PDF)\n\n\n\n Back to top",
     "crumbs": [
       "Home",
       "Week 9: Data Ownership",
-      "Overview"
+      "Data and ethics"
+    ]
+  },
+  {
+    "objectID": "week-9/visibility-of-what-slides.html",
+    "href": "week-9/visibility-of-what-slides.html",
+    "title": "Visibility of what? slides",
+    "section": "",
+    "text": "Read here the guest lecture slides\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "week-10/topic-1.html",
+    "href": "week-10/topic-1.html",
+    "title": "Genomic data: What is it and how to analyse it",
+    "section": "",
+    "text": "What is genomic data, how can one analyse it and why is it important? The purpose of this topic is to introduce you to genomic data and explain how its analysis enables personalised treatment and prevention of disease.",
+    "crumbs": [
+      "Home",
+      "Week 10: Working with Genomic Data",
+      "Topic 1: Genomic data: What is it and how to analyse it"
+    ]
+  },
+  {
+    "objectID": "week-10/topic-1.html#overview",
+    "href": "week-10/topic-1.html#overview",
+    "title": "Genomic data: What is it and how to analyse it",
+    "section": "",
+    "text": "What is genomic data, how can one analyse it and why is it important? The purpose of this topic is to introduce you to genomic data and explain how its analysis enables personalised treatment and prevention of disease.",
+    "crumbs": [
+      "Home",
+      "Week 10: Working with Genomic Data",
+      "Topic 1: Genomic data: What is it and how to analyse it"
+    ]
+  },
+  {
+    "objectID": "week-10/topic-1.html#dna-data-sequencing-and-modelling",
+    "href": "week-10/topic-1.html#dna-data-sequencing-and-modelling",
+    "title": "Genomic data: What is it and how to analyse it",
+    "section": "DNA Data: Sequencing and Modelling",
+    "text": "DNA Data: Sequencing and Modelling\nWatch the following 4 videos to find out what DNA data looks like, and how it is sequenced, modelled and analysed.\nIntroduction to Genomic Data\nDNA and Sequencing\nModelling Genomic Data\nAnalysing Genomic Data",
+    "crumbs": [
+      "Home",
+      "Week 10: Working with Genomic Data",
+      "Topic 1: Genomic data: What is it and how to analyse it"
+    ]
+  },
+  {
+    "objectID": "week-10/topic-3.html",
+    "href": "week-10/topic-3.html",
+    "title": "Genome-wide association studies",
+    "section": "",
+    "text": "A genome-wide association study (GWAS) is a hypothesis-free method of finding genetic factors that are associated with a trait or disease. Any two individuals randomly sampled from the population will differ in only about 0.5% of their genetic makeup:\n\n0.1%: Single nucleotide polymorphisms (SNPs)\n0.4%: Structural variations including copy number variations (CNVs) and large scale insertions, deletions, or inversions\n\nA SNP occurs when a single base of DNA is substituted with another, resulting in a polymorphism (for example, a C–G basepair being subtituted with a T-A basepair). SNPs occur once in every 100–1000 basepairs (BP) on average. Currently there are about 80 million known SNPs in the human genome.\n\n\n\n\n\nGWAS typically analyse common SNPs (with frequencies &gt;= 1%). In a GWAS, every SNP available in the data set is tested, so there will be as many tests as their are SNPs. A typical dataset will contain hundreds of thousands to several million SNPs.",
+    "crumbs": [
+      "Home",
+      "Week 10: Working with Genomic Data",
+      "Topic 3: Genome-wide association studies"
+    ]
+  },
+  {
+    "objectID": "week-10/topic-3.html#introduction",
+    "href": "week-10/topic-3.html#introduction",
+    "title": "Genome-wide association studies",
+    "section": "",
+    "text": "A genome-wide association study (GWAS) is a hypothesis-free method of finding genetic factors that are associated with a trait or disease. Any two individuals randomly sampled from the population will differ in only about 0.5% of their genetic makeup:\n\n0.1%: Single nucleotide polymorphisms (SNPs)\n0.4%: Structural variations including copy number variations (CNVs) and large scale insertions, deletions, or inversions\n\nA SNP occurs when a single base of DNA is substituted with another, resulting in a polymorphism (for example, a C–G basepair being subtituted with a T-A basepair). SNPs occur once in every 100–1000 basepairs (BP) on average. Currently there are about 80 million known SNPs in the human genome.\n\n\n\n\n\nGWAS typically analyse common SNPs (with frequencies &gt;= 1%). In a GWAS, every SNP available in the data set is tested, so there will be as many tests as their are SNPs. A typical dataset will contain hundreds of thousands to several million SNPs.",
+    "crumbs": [
+      "Home",
+      "Week 10: Working with Genomic Data",
+      "Topic 3: Genome-wide association studies"
+    ]
+  },
+  {
+    "objectID": "week-10/topic-3.html#performing-an-association-test",
+    "href": "week-10/topic-3.html#performing-an-association-test",
+    "title": "Genome-wide association studies",
+    "section": "Performing an association test",
+    "text": "Performing an association test\n\n\n\n\n\nAn association test is performed by comparing a genotype at a particular SNP marker to a phenotype (a trait or disease). This test is usually done within a regression framework, using linear regression for continuous/quantitative phenotypes (like height) or a logistic regression for a binary or case/control phenotype (like disease status).\nAt each SNP there are typically two alleles, for example C and T. This allows for four possible genotypes: CC homozygote, CT or TC heterozyogotes, and TT homozygotes. The basic association tests assumes that substituting one allele for the other has an additive effect on the phenotype. This means that the model assumes that the average difference in phenotype between the CC genotype and the CT genotype is the same as between the CT and TT genotype.\nTo run the regression, the SNP genotype is encoded to a number as a count of one of the alleles (which allele is chosen is arbitrary, but traditionally it is the minor allele). The chosen allele is called the “effect allele”. In this example, if the T allele is chosen as the effect allele, then the numeric encoding is the number of T alleles in the genotype: CC = 0, CT and TC = 1, and TT = 2. This numeric representation can then be entered into a regression formula:\n\n\n\n\n\nwhere Yi is the phenotype of participant i, Xi is a vector of covariates for participant i, gij is the numerical genotype for participant i at SNP j, and eij is the error term. B is a vector of regression coefficients for the covariates and βj is the regression coefficient for SNP j. From the fitted regression model, the beta coefficient βj for the SNP represents the average substitution effect of having one additional copy of the effect allele.\nBinary traits like disease status are analysed as case-control studies using logistic regression. In a case-control analysis, the beta coefficient represents the change in log-odds of having the disease for every additional copy of the effect allele. Exponentiating the beta coefficient,  , converts the effect size to an odds ratio.",
+    "crumbs": [
+      "Home",
+      "Week 10: Working with Genomic Data",
+      "Topic 3: Genome-wide association studies"
+    ]
+  },
+  {
+    "objectID": "week-10/topic-3.html#population-stratification",
+    "href": "week-10/topic-3.html#population-stratification",
+    "title": "Genome-wide association studies",
+    "section": "Population stratification",
+    "text": "Population stratification\nOne possible confounder when performing association tests is that many allele frequencies differ between populations and subpopulations, while disease prevalences also differ. This can create false associations between SNPs and diseases.\nThese systematic differences in allele frequencies between subpopulations is called “population stratification”. The most obvious cause of stratification is ancestry but it can also be caused by confounding between environmental factors and geography. A principal components analysis of genetic variation across the whole genome can be used to visualise this variation.\nA statistical summary of the first two major dimensions of variation (PC = principal component). Each participant is plotted at their genetic coordinates using text label for their country of origin. The plot resembles the geographic relationship between each country.\n\n\n\n\n\nNovembre et al “Genes mirror geography within Europe” 2008\nThe association between polygenic burden for traits and diseases and UK geography can be explored on the Genes & Geography in Great Britain web app, based on the paper Abdellaoui et al. “Genetic correlates of social stratification in Great Britain” 2019.\nThere are other sources of false positives, such as technical artifacts and batch effects when cases and controls are genotyped separately, but these are usually easier to detect and remove during standard quality control (QC) processing.",
+    "crumbs": [
+      "Home",
+      "Week 10: Working with Genomic Data",
+      "Topic 3: Genome-wide association studies"
+    ]
+  },
+  {
+    "objectID": "week-10/topic-3.html#multiple-testing-and-significance",
+    "href": "week-10/topic-3.html#multiple-testing-and-significance",
+    "title": "Genome-wide association studies",
+    "section": "Multiple testing and significance",
+    "text": "Multiple testing and significance\nGenetic data can contain hundreds of thousands or millions of variants. What p-value should be used to determine statistical significance?\nStandard methods to correct for multiple testing, such as Bonferroni correction based on the number of tests, are too conservative. This is because SNP markers are not independent. Instead, SNPs that are physically close to each other on a chromosome tend to be correlated (termed “linkage disequilibrium”). This correlation is because recombination breaks up the linkage between a mutation and the rest of the chromosome as it is passed down through generations.\n\n\n\n\n\nHettiarachchi, G., Komar, A.A. (2022). GWAS to Identify SNPs Associated with Common Diseases and Individual Risk: Genome Wide Association Studies (GWAS) to Identify SNPs Associated with Common Diseases and Individual Risk. https://doi.org/10.1007/978-3-031-05616-1_4\nThe p-value threshold can be derived empirically from the number of independent genomic regions, which has been determined to be about 1 million. Thus a multiple testing correction of p &lt;= 0.05/1,000,000 = 5 × 10-8 is used as the standard significance threshold in GWAS.\nThe lack of independence among SNPs also means that, for any genomic region found to be associated with the trait, it is necessary to select one or more SNPs that represent or cause the signal in that region (“clumping”).",
+    "crumbs": [
+      "Home",
+      "Week 10: Working with Genomic Data",
+      "Topic 3: Genome-wide association studies"
+    ]
+  },
+  {
+    "objectID": "week-10/topic-3.html#summarising-the-results",
+    "href": "week-10/topic-3.html#summarising-the-results",
+    "title": "Genome-wide association studies",
+    "section": "Summarising the results",
+    "text": "Summarising the results\nThe results from a genome-wide association study can be visualised using a graph that is called a Manhattan plot. The plot features results for each SNP plotted by chromosome and basepair position on the x-axis versus transformed p-values on the y-axis. The p-values are transformed as the negative log 10 [-log10(P)], which turns very small p-values into large, positive numbers.\n\n\n\n\n\nPGC SCZ 2014.\nTo summarise the results, SNPs that nearby and in linkage disequilibrium with each other are clumped together, and the SNP within the clumped region with the smallest p-value is selected. There are other more advanced techniques for determining the causal SNP or set of SNPs in a region, such as conditional-and-joint analysis and finemapping.\n\n\n\n\n\nOnce the SNPs are selected, the GWAS signals can be integrated with other bioinformatics data to map the SNPs to genes and explore the functional implications of the associations.",
+    "crumbs": [
+      "Home",
+      "Week 10: Working with Genomic Data",
+      "Topic 3: Genome-wide association studies"
+    ]
+  },
+  {
+    "objectID": "week-10/topic-3.html#reading-list",
+    "href": "week-10/topic-3.html#reading-list",
+    "title": "Genome-wide association studies",
+    "section": "Reading list",
+    "text": "Reading list\n\nA tutorial on statistical methods for population association studies\nGene–environment correlations across geographic regions affect genome-wide association studies\nGenome-wide association studies",
+    "crumbs": [
+      "Home",
+      "Week 10: Working with Genomic Data",
+      "Topic 3: Genome-wide association studies"
+    ]
+  },
+  {
+    "objectID": "week-10/topic-5.html",
+    "href": "week-10/topic-5.html",
+    "title": "Part 2: Ethics and governance for digital disease surveillance",
+    "section": "",
+    "text": "This week’s topic has been curated by Dr. Kasia Banas, Undergraduate Talent Lead and Programme Director at the College of Medicine and Veterinary Medicine.\nRequired Readings\nChapter 2 - An ethical framework. Public Health: ethical issues. Nuffield Council on Bioethics. November 2007. pp 11-28.\nChapter 2 - An ethical framework (PDF)\nGuide to the ethics of surveillance and quarantine for novel coronavirus\n\n\n\n Back to top",
+    "crumbs": [
+      "Home",
+      "Week 10: Working with Genomic Data",
+      "Friday Seminar: Part 2 - Ethics and governance for digital disease surveillance"
     ]
   },
   {
