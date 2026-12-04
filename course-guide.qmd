@@ -4,51 +4,16 @@ title: "Course guide"
 
 ## How to use this site
 
-This notebook brings together the readings, videos and exercises for Data Science in Health and Social Care (HEIN110392026-7SV1FLEX).
+This notebook brings together the readings, videos and exercises for Data Science for Health and Biomedical Sciences (BIME10076).
 
-| When | Your purpose | Useful action |
-|---|---|---|
-| Before teaching | Orient yourself to the question and vocabulary | Read the topic banner, outcomes, and “at a glance” section |
-| During the week | Connect theory and the code-along| Annotate the worked reasoning and reporting template |
-| After teaching | Consolidate and practise retrieval | Use the discussion boards to ask any questions |
-| During assessment | Check principles and reporting structure | Use the resources available, then write in your own words for your own analysis |
-
-## A note-taking pattern that works
-
-On each topic page, keep four questions in view:
-
-- **Question:** What uncertainty are we trying to reduce?
-- **Method:** What does the method calculate, compare, or assume?
-- **Interpretation:** What can we say in plain language?
-- **Limits:** What would make that interpretation misleading?
-
-::: {.callout-tip}
-## Do not collect numbers without meaning
-
-Every result in your worksheets should have a sentence beside it explaining the population, variables, comparison, outcome, uncertainty, and the decision it could inform.
-:::
-
-## The Introduction to Statistics for Health and Social  Care reasoning loop
-
-::: {.reasoning-loop}
-**Question → Data → Description → Method → Estimate → Uncertainty → Assumptions → Meaning → Documentation**
-:::
-
-The loop is deliberately longer than “choose a test and read the p-value”. An implausible result can reveal a coding problem; a violated assumption can change the model; and a change in the research aim can change the target quantity.
-
-## How to read statistical output
-
-1. Confirm the analysed population and number of observations.
-2. Check the outcome, exposure, groups, reference categories, units, and time horizon.
-3. Find the estimate or prediction—not only the test statistic.
-4. Read the confidence interval or other measure of uncertainty.
-5. Check assumptions, diagnostics, missing-data handling, and sensitivity analyses.
-6. Translate the result into one plain-language sentence.
-7. State what the analysis cannot establish.
+1. **Start with the weekly overview.** Check the learning outcomes and the structure of the week's materials.
+2. **Work through the topics.** Use the sidebar to find each reading, video and exercise.
+3. **Practise as you go.** Follow the R examples and attempt the exercises provided in the weekly pages.
+4. **Return when you need a reference.** Use search to find a concept, or [browse all ten weeks](weeks.qmd).
 
 ## Course arrangements
 
-Consult the course area on Learn for current timetables, course and assessment information available on the handbooks, and announcements.
+Consult the course area on Learn for current timetables, assessment information and announcements.
 
 ## Using generative AI
 

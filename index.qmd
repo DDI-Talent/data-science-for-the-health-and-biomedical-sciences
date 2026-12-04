@@ -1,5 +1,5 @@
 ---
-title: "Introduction to Statistics in Health and Social Care"
+title: "Data Science for Health and Biomedical Sciences"
 sidebar: false
 toc: false
 page-layout: full
@@ -7,44 +7,36 @@ page-layout: full
 
 ::: hero
 ::: eyebrow
-HEIN110392026-7SV1FLEX · A living course notebook
+BIME10076 · A living course notebook
 :::
 
 # Make sense of health data.
 
-Build the habits to analyse health data, choose models thoughtfully, and recognise when statistical practice makes evidence less trustworthy.
+Build the foundations to work with biomedical and healthcare data: develop practical R skills, communicate findings and consider the people behind the data.
 
 ::: hero-actions
-<a href="week-1/index.html">Start with Week 1</a> <a class="secondary" href="course-guide.html">Use the course notebook</a> <a class="secondary" href="weeks.html">Explore all weeks</a>
+<a href="week-1/index.html">Start with Week 1</a> <a class="secondary" href="course-guide.html">Use the course guide</a> <a class="secondary" href="weeks.html">Explore all weeks</a>
 :::
 :::
 
-## Five weeks, one connected analysis
+## Data skills for health and biomedical sciences
 
-Statistics is the collection, analysis, interpretation, and presentation of data. It is an essential tool for data scientists working in health and social care.
-
-This course provides an introduction to statistics for data scientists in the health and social care sector. It takes an applied approach, analysing real-world data drawn from health, social, and care services using the statistical software R.
-
-No prior experience of statistics is required. However, familiarity with basic mathematical concepts is assumed, including the mean, median, variance, exponents, logarithms, and summations. Students are also expected to have some awareness of R programming and R Markdown, though not of specific packages or functions.
-
-The course begins by introducing core statistical ideas, including populations and samples. It then covers data measurement and presentation, descriptive statistics, probability distributions, and statistical inference. A range of statistical tests is introduced to support the comparison of groups and the testing of hypotheses.
-
-Later in the course, we explore correlation and causation, focusing on the important distinction between the two. Finally, the course concludes with an introduction to linear regression and its natural extensions, including logistic and multivariate regression, which you may encounter in future courses.
+Data science is revolutionising how medicine is understood, how biomedical research is conducted and how healthcare is delivered. This course equips honours students with the foundations and data skills needed for data-driven innovation.
 
 ::: semester-heading
-## Your five-week pathway
+## Your ten-week pathway
 
-From descriptive statistics to linear and logistic regressions. 
+From first steps in R to working with health and genomic data
 :::
 
 ::: topic-grid
-<a class="topic-card" href="week-1/index.html">[WEEK 01]{.number}[Describing Data]{.topic-title}[This week introduces the fundamentals of statistics, covering the distinction between descriptive and inferential statistics and their role in summarising data and generalising insights. Students will learn about distributions, measures of central tendency and spread, and how to visualise data effectively using tools like histrograms and box plots.]{.topic-description}</a> <a class="topic-card" href="week-2/index.html">[WEEK 02]{.number}[Inferential Statistics]{.topic-title}[This week explores inferential statistics, focusing on using sample data to make generalisations about populations. Key topics include hypothesis testing, the central limit theorem, p-values, and confidence intervals, providing a foundation for applying statistical inference in health and social care contexts.]{.topic-description}</a> <a class="topic-card" href="week-3/index.html">[WEEK 03]{.number}[Comparing Groups and Testing Hypotheses]{.topic-title}[This week, you will learn about statistical tests for comparing groups, including tests for equality of means, variances, and variable dependence. This week emphasises how to use these tests to make data-driven decisions in health and social care while ensuring rigour and reproducibility.]{.topic-description}</a> <a class="topic-card" href="week-4/index.html">[WEEK 04]{.number}[Correlation and Causation]{.topic-title}[This week, you will explore how relationships between variables are quantified and interpreted using correlation, and why association alone is not sufficient to infer cause and effect. The chapter introduces measures of association, estimation and hypothesis testing for correlation, and the limitations of correlational analyses. You will also examine why correlation does not imply causation.]{.topic-description}</a> <a class="topic-card" href="week-5/index.html">[WEEK 05]{.number}[Linear and Logistic Regression]{.topic-title}[This week you will cover the analysis of relationships between variables using regression techniques. You will learn how to quantify relationships with both continuous (linear) and discrete (logistic) outcomes, and understand the assumptions underpinning these methods.]{.topic-description}</a> 
+<a class="topic-card" href="week-1/index.html">[WEEK 01]{.number}[Introduction]{.topic-title}[Explore health data science, ethics, R and R Markdown.]{.topic-description}</a> <a class="topic-card" href="week-2/index.html">[WEEK 02]{.number}[Data Tidying and Wrangling]{.topic-title}[Import, explore and prepare data with the tidyverse.]{.topic-description}</a> <a class="topic-card" href="week-3/index.html">[WEEK 03]{.number}[Data Visualisation and Storytelling]{.topic-title}[Communicate data through visualisation, storytelling and ggplot2.]{.topic-description}</a> <a class="topic-card" href="week-4/index.html">[WEEK 04]{.number}[Analysing and Presenting Data in R]{.topic-title}[Work with factors and joins, refine plots and bring your skills together.]{.topic-description}</a> <a class="topic-card" href="week-5/index.html">[WEEK 05]{.number}[Making Maps and Tables in R]{.topic-title}[Explore geospatial data, create tables and practise writing functions.]{.topic-description}</a> <a class="topic-card" href="week-6/index.html">[WEEK 06]{.number}[Machine Learning & Analysing Clinical Text]{.topic-title}[Explore machine learning, clinical text and ethical data sharing.]{.topic-description}</a> <a class="topic-card" href="week-7/index.html">[WEEK 07]{.number}[Improving Healthcare Processes & Integrating Health Data]{.topic-title}[Examine computational approaches to healthcare processes and connected data.]{.topic-description}</a> <a class="topic-card" href="week-8/index.html">[WEEK 08]{.number}[AI in Health and Medicine]{.topic-title}[Explore advances in Artificial Intelligence in the context of Health and Medicine.]{.topic-description}</a> <a class="topic-card" href="week-9/index.html">[WEEK 09]{.number}[Data Ownership]{.topic-title}[Consider ownership and interpretation of health data.]{.topic-description}</a> <a class="topic-card" href="week-10/index.html">[WEEK 10]{.number}[Working with Genomic Data]{.topic-title}[Explore genomic data, sequencing and genome-wide association studies.]{.topic-description}</a>
 :::
 
 ::: callout-note
 ## Current course arrangements
 
-Consult the course area on Learn for current timetables, course and assessment information available on the handbooks, and announcements.
+Use the course area on Learn for the timetable, assessment information and announcements.
 :::
 
 Edinburgh Medical School · College of Medicine and Veterinary Medicine
