@@ -670,7 +670,7 @@
     "href": "course-guide.html",
     "title": "Course guide",
     "section": "",
-    "text": "This notebook brings together the readings, videos and exercises for Data Science in Health and Social Care (HEIN110392026-7SV1FLEX).\n\n\n\n\n\n\n\n\nWhen\nYour purpose\nUseful action\n\n\n\n\nBefore teaching\nOrient yourself to the question and vocabulary\nRead the topic banner, outcomes, and “at a glance” section\n\n\nDuring the week\nConnect theory and the code-along\nAnnotate the worked reasoning and reporting template\n\n\nAfter teaching\nConsolidate and practise retrieval\nUse the discussion boards to ask any questions\n\n\nDuring assessment\nCheck principles and reporting structure\nUse the resources available, then write in your own words for your own analysis",
+    "text": "This notebook brings together the readings, videos and exercises for Data Science for Health and Biomedical Sciences (BIME10076).\n\nStart with the weekly overview. Check the learning outcomes and the structure of the week’s materials.\nWork through the topics. Use the sidebar to find each reading, video and exercise.\nPractise as you go. Follow the R examples and attempt the exercises provided in the weekly pages.\nReturn when you need a reference. Use search to find a concept, or browse all ten weeks.",
     "crumbs": [
       "Home",
       "How to use this site"
@@ -681,40 +681,7 @@
     "href": "course-guide.html#how-to-use-this-site",
     "title": "Course guide",
     "section": "",
-    "text": "This notebook brings together the readings, videos and exercises for Data Science in Health and Social Care (HEIN110392026-7SV1FLEX).\n\n\n\n\n\n\n\n\nWhen\nYour purpose\nUseful action\n\n\n\n\nBefore teaching\nOrient yourself to the question and vocabulary\nRead the topic banner, outcomes, and “at a glance” section\n\n\nDuring the week\nConnect theory and the code-along\nAnnotate the worked reasoning and reporting template\n\n\nAfter teaching\nConsolidate and practise retrieval\nUse the discussion boards to ask any questions\n\n\nDuring assessment\nCheck principles and reporting structure\nUse the resources available, then write in your own words for your own analysis",
-    "crumbs": [
-      "Home",
-      "How to use this site"
-    ]
-  },
-  {
-    "objectID": "course-guide.html#a-note-taking-pattern-that-works",
-    "href": "course-guide.html#a-note-taking-pattern-that-works",
-    "title": "Course guide",
-    "section": "A note-taking pattern that works",
-    "text": "A note-taking pattern that works\nOn each topic page, keep four questions in view:\n\nQuestion: What uncertainty are we trying to reduce?\nMethod: What does the method calculate, compare, or assume?\nInterpretation: What can we say in plain language?\nLimits: What would make that interpretation misleading?\n\n\n\n\n\n\n\nTipDo not collect numbers without meaning\n\n\n\nEvery result in your worksheets should have a sentence beside it explaining the population, variables, comparison, outcome, uncertainty, and the decision it could inform.",
-    "crumbs": [
-      "Home",
-      "How to use this site"
-    ]
-  },
-  {
-    "objectID": "course-guide.html#the-introduction-to-statistics-for-health-and-social-care-reasoning-loop",
-    "href": "course-guide.html#the-introduction-to-statistics-for-health-and-social-care-reasoning-loop",
-    "title": "Course guide",
-    "section": "The Introduction to Statistics for Health and Social Care reasoning loop",
-    "text": "The Introduction to Statistics for Health and Social Care reasoning loop\n\nQuestion → Data → Description → Method → Estimate → Uncertainty → Assumptions → Meaning → Documentation\n\nThe loop is deliberately longer than “choose a test and read the p-value”. An implausible result can reveal a coding problem; a violated assumption can change the model; and a change in the research aim can change the target quantity.",
-    "crumbs": [
-      "Home",
-      "How to use this site"
-    ]
-  },
-  {
-    "objectID": "course-guide.html#how-to-read-statistical-output",
-    "href": "course-guide.html#how-to-read-statistical-output",
-    "title": "Course guide",
-    "section": "How to read statistical output",
-    "text": "How to read statistical output\n\nConfirm the analysed population and number of observations.\nCheck the outcome, exposure, groups, reference categories, units, and time horizon.\nFind the estimate or prediction—not only the test statistic.\nRead the confidence interval or other measure of uncertainty.\nCheck assumptions, diagnostics, missing-data handling, and sensitivity analyses.\nTranslate the result into one plain-language sentence.\nState what the analysis cannot establish.",
+    "text": "This notebook brings together the readings, videos and exercises for Data Science for Health and Biomedical Sciences (BIME10076).\n\nStart with the weekly overview. Check the learning outcomes and the structure of the week’s materials.\nWork through the topics. Use the sidebar to find each reading, video and exercise.\nPractise as you go. Follow the R examples and attempt the exercises provided in the weekly pages.\nReturn when you need a reference. Use search to find a concept, or browse all ten weeks.",
     "crumbs": [
       "Home",
       "How to use this site"
@@ -725,7 +692,7 @@
     "href": "course-guide.html#course-arrangements",
     "title": "Course guide",
     "section": "Course arrangements",
-    "text": "Course arrangements\nConsult the course area on Learn for current timetables, course and assessment information available on the handbooks, and announcements.",
+    "text": "Course arrangements\nConsult the course area on Learn for current timetables, assessment information and announcements.",
     "crumbs": [
       "Home",
       "How to use this site"
@@ -745,31 +712,31 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Introduction to Statistics in Health and Social Care",
+    "title": "Data Science for Health and Biomedical Sciences",
     "section": "",
-    "text": "HEIN110392026-7SV1FLEX · A living course notebook\n\n\n\nBuild the habits to analyse health data, choose models thoughtfully, and recognise when statistical practice makes evidence less trustworthy.\n\nStart with Week 1 Use the course notebook Explore all weeks\nEdinburgh Medical School · College of Medicine and Veterinary Medicine",
+    "text": "BIME10076 · A living course notebook\n\n\n\nBuild the foundations to work with biomedical and healthcare data: develop practical R skills, communicate findings and consider the people behind the data.\n\nStart with Week 1 Use the course guide Explore all weeks\nEdinburgh Medical School · College of Medicine and Veterinary Medicine",
     "crumbs": [
       "Home",
       "Course home"
     ]
   },
   {
-    "objectID": "index.html#five-weeks-one-connected-analysis",
-    "href": "index.html#five-weeks-one-connected-analysis",
-    "title": "Introduction to Statistics in Health and Social Care",
-    "section": "Five weeks, one connected analysis",
-    "text": "Five weeks, one connected analysis\nStatistics is the collection, analysis, interpretation, and presentation of data. It is an essential tool for data scientists working in health and social care.\nThis course provides an introduction to statistics for data scientists in the health and social care sector. It takes an applied approach, analysing real-world data drawn from health, social, and care services using the statistical software R.\nNo prior experience of statistics is required. However, familiarity with basic mathematical concepts is assumed, including the mean, median, variance, exponents, logarithms, and summations. Students are also expected to have some awareness of R programming and R Markdown, though not of specific packages or functions.\nThe course begins by introducing core statistical ideas, including populations and samples. It then covers data measurement and presentation, descriptive statistics, probability distributions, and statistical inference. A range of statistical tests is introduced to support the comparison of groups and the testing of hypotheses.\nLater in the course, we explore correlation and causation, focusing on the important distinction between the two. Finally, the course concludes with an introduction to linear regression and its natural extensions, including logistic and multivariate regression, which you may encounter in future courses.",
+    "objectID": "index.html#data-skills-for-health-and-biomedical-sciences",
+    "href": "index.html#data-skills-for-health-and-biomedical-sciences",
+    "title": "Data Science for Health and Biomedical Sciences",
+    "section": "Data skills for health and biomedical sciences",
+    "text": "Data skills for health and biomedical sciences\nData science is revolutionising how medicine is understood, how biomedical research is conducted and how healthcare is delivered. This course equips honours students with the foundations and data skills needed for data-driven innovation.",
     "crumbs": [
       "Home",
       "Course home"
     ]
   },
   {
-    "objectID": "index.html#your-five-week-pathway",
-    "href": "index.html#your-five-week-pathway",
-    "title": "Introduction to Statistics in Health and Social Care",
-    "section": "Your five-week pathway",
-    "text": "Your five-week pathway\nFrom descriptive statistics to linear and logistic regressions.",
+    "objectID": "index.html#your-ten-week-pathway",
+    "href": "index.html#your-ten-week-pathway",
+    "title": "Data Science for Health and Biomedical Sciences",
+    "section": "Your ten-week pathway",
+    "text": "Your ten-week pathway\nFrom first steps in R to working with health and genomic data",
     "crumbs": [
       "Home",
       "Course home"
@@ -778,9 +745,9 @@
   {
     "objectID": "weeks.html",
     "href": "weeks.html",
-    "title": "Available Resources",
+    "title": "Readings, videos, and exercises",
     "section": "",
-    "text": "Explore readings, videos and self-guided exercises across five weeks of Introduction to Statistics for Health and Social Care. Select a week to open its overview, then use the sidebar to move between its topics.\nFor current course arrangements, assessment information and announcements, consult the course area on Learn.\n\nWEEK 01Describing DataThis week introduces the fundamentals of statistics, covering the distinction between descriptive and inferential statistics and their role in summarising data and generalising insights. Students will learn about distributions, measures of central tendency and spread, and how to visualise data effectively using tools like histrograms and box plots. WEEK 02Inferential StatisticsThis week explores inferential statistics, focusing on using sample data to make generalisations about populations. Key topics include hypothesis testing, the central limit theorem, p-values, and confidence intervals, providing a foundation for applying statistical inference in health and social care contexts. WEEK 03Comparing Groups and Testing HypothesesThis week, you will learn about statistical tests for comparing groups, including tests for equality of means, variances, and variable dependence. This week emphasises how to use these tests to make data-driven decisions in health and social care while ensuring rigour and reproducibility. WEEK 04Correlation and CausationThis week, you will explore how relationships between variables are quantified and interpreted using correlation, and why association alone is not sufficient to infer cause and effect. The chapter introduces measures of association, estimation and hypothesis testing for correlation, and the limitations of correlational analyses. You will also examine why correlation does not imply causation. WEEK 05Linear and Logistic RegressionThis week you will cover the analysis of relationships between variables using regression techniques. You will learn how to quantify relationships with both continuous (linear) and discrete (logistic) outcomes, and understand the assumptions underpinning these methods.\n\n\n\n\n Back to top",
+    "text": "Explore readings, videos and self-guided exercises across ten weeks of health and biomedical data science. Select a week to open its overview, then use the sidebar to move between its topics.\nFor current course arrangements, assessment information and announcements, consult the course area on Learn.\n\nWEEK 01IntroductionExplore health data science, ethics, R and R Markdown. WEEK 02Data Tidying and WranglingImport, explore and prepare data with the tidyverse. WEEK 03Data Visualisation and StorytellingCommunicate data through visualisation, storytelling and ggplot2. WEEK 04Analysing and Presenting Data in RWork with factors and joins, refine plots and bring your skills together. WEEK 05Making Maps and Tables in RExplore geospatial data, create tables and practise writing functions. WEEK 06Machine Learning & Analysing Clinical TextExplore machine learning, clinical text and ethical data sharing. WEEK 07Improving Healthcare Processes & Integrating Health DataExamine computational approaches to healthcare processes and connected data. WEEK 08AI in Health and MedicineExplore advances in Artificial Intelligence in the context of Health and Medicine. WEEK 09Data OwnershipConsider ownership and interpretation of health data. WEEK 10Working with Genomic DataExplore genomic data, sequencing and genome-wide association studies.\n\n\n\n\n Back to top",
     "crumbs": [
       "Home",
       "All weeks"
